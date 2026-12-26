@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hooshball.vc.ci/sitemap.xml
